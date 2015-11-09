@@ -12,9 +12,9 @@ Bine ati venit pe pagina noastra de wiki! Echipa noastra, alcatuita din membrii 
 
 Mainly, nu dorim sa facem altceva decat sa concepem un joc de tip roll-dice, care presupune punctarea jucatorului in functie de cuvintele pe care le-a creeat, pornind de la literele pe care le-a obtinut in urma procesului de 'rolling'. Mai multe detalii gasiti pe pagina : [Proiect 1 MPS](http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1).
 
-Pentru implementarea acestui proiect am utilizat doua limbaje de programare:
-1) C# in Visual Studio 2015, Unity v 1.5 (pentru integrarea tuturor modulelor implementate)
-2) Java - JDK 1.6, IntelliJ Community Edition.
+Pentru implementarea acestui proiect am utilizat doua limbaje de programare:  
+1. C# in Visual Studio 2015, Unity v 1.5 (pentru integrarea tuturor modulelor implementate)  
+2. Java - JDK 1.6, IntelliJ Community Edition.  
 
 In C# am implementat intreaga functionalitate a proiectului (backend & frontend) iar in Java am realizat lista de cuvinte valide.
 
