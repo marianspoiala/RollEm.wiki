@@ -10,17 +10,18 @@ Bine ati venit pe pagina noastra de wiki! Echipa noastra, alcatuita din membrii 
      Avram Florin, 342C3, avram.florin.c@gmail.com (devback-end, analist)
      Gavril Alexandru, 341C4, alexandru.gavril.florin@gmail.com (dev front-end)
 
-Mainly, nu dorim sa facem altceva decat sa concepem un joc de tip roll-dice, care presupune punctarea jucatorului in functie de cuvintele pe care le-a creeat, pornind de la literele pe care le-a obtinut in urma procesului de 'rolling'. Mai multe detalii gasiti pe pagina : [Proiect 1 MPS](http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1).
+Roll Em' este un joc interactiv ce permite utilizatorilor sa "arunce" 9 zaruri cu litere si sa formeze cuvinte, iar in functie de complexitate si numarul de cuvinte descoperite, acesta va primi un punctaj. Mai multe detalii gasiti pe pagina : [Proiect 1 MPS](http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1).
 
-Pentru implementarea acestui proiect am utilizat doua limbaje de programare:  
-1. C# in Visual Studio 2015, Unity v 1.5 (pentru integrarea tuturor modulelor implementate)  
-2. Java - JDK 1.6, IntelliJ Community Edition.  
+Pentru implementarea acestui proiect am utilizat doua limbaje de programare si un tool pentru modelarea interfetei grafice :  
+1. C# - IDE Visual Studio 2015
+2. Unity v1.5 - integrare cu scripturi de C# pentru functionalitate  
+3. Java JDK 1.6 - IDE IntelliJ Community Edition.
 
-In C# am implementat intreaga functionalitate a proiectului (backend & frontend) iar in Java am realizat lista de cuvinte valide.
+Cu ajutorul Visual Studio 2015, mai precis in C#, am implementat intreaga functionalitate a proiectului, iar in Java am realizat lista de cuvinte valide si prototipul initial care a fost apoi rescris in C#. Unity utilizeaza scripturile de C# pentru a adauga functionalitate obiectelor modelate, care de altfel sunt statice.
 
-All in all, it is fun. If you have further questions, ask our team leader.
+Pentru mai multe intrebari, va sta la dispozitie intreaga echipa si ne puteti contacta prin email.
 
-## Real versions of RollEm games - for fun -
+## Alte jocuri similare de tipul RollEm - for fun -
 1. [DiceWords](http://boardgamegeek.com/boardgame/26207/dicewords)
 2. [Cross-Words](http://boardgamegeek.com/boardgame/159537/ad-lib-crossword-cubes)
 3. [Word-Mouth](http://boardgamegeek.com/boardgame/18507/word-mouth)
