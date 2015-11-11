@@ -13,7 +13,7 @@ Bine ati venit pe pagina noastra de wiki! Echipa noastra, alcatuita din membrii 
 Roll Em' este un joc interactiv ce permite utilizatorilor sa "arunce" 9 zaruri cu litere si sa formeze cuvinte, iar in functie de complexitate si numarul de cuvinte descoperite, acesta va primi un punctaj. Mai multe detalii gasiti pe pagina : [Proiect 1 MPS](http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1).
 
 Pentru implementarea acestui proiect am utilizat doua limbaje de programare si un tool pentru modelarea interfetei grafice :  
-1. C# - IDE Visual Studio 2015
+1. C# - IDE Visual Studio 2015  
 2. Unity v1.5 - integrare cu scripturi de C# pentru functionalitate  
 3. Java JDK 1.6 - IDE IntelliJ Community Edition.
 
